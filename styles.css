@@ -1,0 +1,49 @@
+:root {
+  --bg: #f6f6f6;
+  --rule: #a2a9b1;
+  --text: #202122;
+  --muted: #54595d;
+}
+
+body {
+  margin: 0;
+  padding: 2.5rem 1.25rem 3rem;
+  max-width: 36rem;
+  margin-inline: auto;
+  font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.75rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.byline {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 1.75rem 0;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
